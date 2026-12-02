@@ -1,63 +1,74 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Market Structure Calendar//2026-11//CN
+PRODID:-//Market Structure Calendar//2026-12//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:2026年11月 市场结构（调仓/结算）
+X-WR-CALNAME:2026年12月 市场结构（调仓/结算）
 X-WR-TIMEZONE:Asia/Shanghai
-X-WR-CALDESC:2026年11月指数调仓日与衍生品结算日。非季末
- 月，无四巫日，故本月不设提醒。建议配色区别于宏观
- 日历。
+X-WR-CALDESC:2026年12月指数调仓日与衍生品结算日。建议配
+ 色区别于宏观日历。
 BEGIN:VEVENT
-UID:20261111-msci-ann@mkt-struct
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20261111
-DTEND;VALUE=DATE:20261112
-SUMMARY:【调仓】MSCI 11月指数审议结果公布
-DESCRIPTION:MSCI官方日程：公布日 11/11（伦敦/纽约收盘后发
- 布，北京时间约 11/12 早间可见）。\n生效日 12/1，即 11/30
-  收盘执行。
+UID:20261211-russell@mkt-struct
+DTSTAMP:20261201T033500Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:★【调仓】Russell 美国指数12月半年度重构 · 执行
+ 日
+DESCRIPTION:FTSE Russell 官方时间表：12/11（周五）美股收盘后
+ 执行重构，12/14（周一）开盘起按新成分运行。\n前序：1
+ 0/30 排名日；11/13 公布预览名单。\n说明：今年起 Russell 
+ 美国指数改为6月/12月半年度重构。\n来源：FTSE Russell 2026
+ 年12月 Russell 美国指数重构时间表公告。
 END:VEVENT
 BEGIN:VEVENT
-UID:20261120-opex@mkt-struct
-DTSTAMP:20261102T000000Z
-DTSTART:20261120T143000Z
-DTEND:20261120T210000Z
-SUMMARY:【美】月度期权到期（第三个周五）
-DESCRIPTION:11月第三个周五，个股及指数期权月度到期。\n
- 美东 09:30-16:00 ET / 北京 22:30-次日05:00。\n非季末月，无股
- 指期货交割。
+UID:20261218-quadwitch@mkt-struct
+DTSTAMP:20261201T033500Z
+DTSTART:20261218T143000Z
+DTEND:20261218T210000Z
+SUMMARY:★★【美】四巫日 衍生品集中到期
+DESCRIPTION:12月第三个周五（12/18）。股指期货、股指期权
+ 、个股期权同日到期结算；Cboe 2026 期权日历确认当日为
+ 月度到期并含季末期权到期。\n美东 09:30-16:00 ET / 北京 12
+ /18 22:30-次日05:00。\n注意：当日同时是 S&P、Nasdaq-100、FTSE
+  全球指数系列的调仓执行日，尾盘成交量通常为平日数
+ 倍；这是全年最后一个四巫日。
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:2天后为四巫日+集中调仓日
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20261120-hsi-ann@mkt-struct
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:【调仓】恒生指数系列季度检讨结果公布
-DESCRIPTION:恒指公司已宣布：11/20 公布截至2026/9/30的季度检
- 讨结果（港股收市后）。\n按惯例变动于 12/4（周五）收
- 市后实施、12/7 起生效，以正式公告为准。
+UID:20261218-sp@mkt-struct
+DTSTAMP:20261201T033500Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:★【调仓】S&P 500 / MidCap 400 / SmallCap 600
+DESCRIPTION:标普道琼斯季度再平衡。\n执行：12/18 美股收盘
+ ；生效：12/21（周一）开盘前（S&P DJI 公告）。\n成分股
+ 变更一般提前约一周公告，具体日期待公布。
 END:VEVENT
 BEGIN:VEVENT
-UID:20261127-csi-ann@mkt-struct
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:【调仓】沪深300 / 中证500 / 1000 / A500 等定期调整公
- 告（预计）
-DESCRIPTION:中证指数半年度定期调整，按往年惯例于11月最
- 后一个周五盘后公告，12月第二个周五（12/11）收市后生
- 效。\n本年度公告日未经官方确认。
+UID:20261218-ndx@mkt-struct
+DTSTAMP:20261201T033500Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:★【调仓】Nasdaq-100 年度成分股重构
+DESCRIPTION:按指数方法论：每年12月第三个周五之后的首个
+ 交易日开盘生效，即 12/21（周一）开盘；执行在 12/18 收
+ 盘。\n年度成分股调整名单目前尚未公布；按方法论（生
+ 效前第六个交易日收盘后公布）预计为 12/11，该日期为
+ 按规则推算，非官方公告。
 END:VEVENT
 BEGIN:VEVENT
-UID:20261130-msci-eff@mkt-struct
-DTSTAMP:20261102T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:★【调仓】MSCI 11月审议执行日
-DESCRIPTION:11/30（周一）各市场收盘执行，12/1 生效。\nA股/
- 港股于 11/30 尾盘集合竞价撮合；美股 16:00 ET 收盘（北京
-  12/1 05:00）。\n11月为MSCI规模较大的审议之一，涉及MSCI中
- 国/新兴市场被动资金。
+UID:20261218-ftse@mkt-struct
+DTSTAMP:20261201T033500Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:【调仓】FTSE Global / All-World / GEIS
+DESCRIPTION:富时全球股票指数系列季度审议。\n执行：12/18 
+ 各市场收盘后；生效：12/21（周一）开盘起（FTSE Russell 11
+ /13 公告）。\n半年度审议在3月与9月，12月为季度调整，
+ 规模小于9月。
 END:VEVENT
 END:VCALENDAR
